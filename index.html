@@ -32,6 +32,7 @@
   body.ingrid #bgCredit { opacity: 0; }
   #bgCredit b { font-weight: 500; color: rgba(255,255,255,.88); }
   #greeting, #clockRow, #date, #hero, #more { text-shadow: 0 2px 30px rgba(0,0,0,.45); }
+  .pill:not(.focus) { text-shadow: 0 1px 14px rgba(0,0,0,.6); }
 
   /* Header: only the pills, small and quiet, top right. */
   #header { position: absolute; right: 96px; top: 48px; z-index: 3; }
@@ -877,8 +878,8 @@
     build(); render();
     backdrop();
   }
-  // ---------- background: a film or series of the moment (TMDB), a new one each time this screen opens ----------
-  // fonds.json is written every morning next to the hosted page (a GitHub Action holds the TMDB key); the helper's
+  // ---------- background: a series (TVmaze) or film (TMDB) picture, a new one each time this screen opens ----------
+  // fonds.json is written every morning next to the hosted page by a GitHub Action (.github/fonds.py); the helper's
   // copy of this page reads the hosted one (backgrounds_url). No list or no picture: the plain background stays.
   var bgShown = false;
   function backdrop() {
@@ -886,7 +887,7 @@
     if (bgShown || !url) return;
     bgShown = true;
     fetch(url, { cache: 'no-store' }).then(function (r) { if (!r.ok) throw r.status; return r.json(); }).then(function (d) {
-      var items = ((d && d.items) || []).filter(function (x) { return x && /^https:\/\/image\.tmdb\.org\/[\w\/.-]+$/.test(x.image); });
+      var items = ((d && d.items) || []).filter(function (x) { return x && /^https:\/\/(image\.tmdb\.org|static\.tvmaze\.com)\/[\w\/.-]+$/.test(x.image); });
       if (!items.length) return;
       var last = ''; try { last = localStorage.getItem('cyt-bg') || ''; } catch (e) {}
       var i = Math.floor(Math.random() * items.length);
@@ -901,7 +902,7 @@
         c.textContent = '';
         b.textContent = pick.title;
         c.appendChild(b);
-        c.appendChild(document.createTextNode('  ·  ' + (pick.kind || '') + (pick.year ? ' ' + pick.year : '') + '  ·  Image TMDB'));
+        c.appendChild(document.createTextNode('  ·  ' + (pick.kind || '') + (pick.year ? ' ' + pick.year : '') + '  ·  Image ' + (pick.source === 'TVmaze' ? 'TVmaze' : 'TMDB')));
         c.classList.add('on');
       };
       img.src = pick.image;
