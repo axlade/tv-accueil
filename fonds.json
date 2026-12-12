@@ -2,18 +2,10 @@
  "updated": "2026-12-12",
  "items": [
   {
-   "title": "The Gilded Age",
+   "title": "Bad Monkey",
    "kind": "Série",
-   "year": "2022",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/388/972279.jpg",
-   "source": "TVmaze",
-   "new": true
-  },
-  {
-   "title": "Percy Jackson et les Olympiens",
-   "kind": "Série",
-   "year": "2023",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/651/1628737.jpg",
+   "year": "2024",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/533/1332705.jpg",
    "source": "TVmaze",
    "new": true
   },
@@ -26,10 +18,74 @@
    "new": true
   },
   {
+   "title": "The Gilded Age",
+   "kind": "Série",
+   "year": "2022",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/388/972279.jpg",
+   "source": "TVmaze",
+   "new": true
+  },
+  {
+   "title": "Dexter: Resurrection",
+   "kind": "Série",
+   "year": "2025",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/648/1621800.jpg",
+   "source": "TVmaze",
+   "new": true
+  },
+  {
+   "title": "12 12 12",
+   "kind": "Série",
+   "year": "2026",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/638/1596426.jpg",
+   "source": "TVmaze",
+   "new": true
+  },
+  {
+   "title": "Yellowjackets",
+   "kind": "Série",
+   "year": "2021",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/449/1124410.jpg",
+   "source": "TVmaze",
+   "new": true
+  },
+  {
+   "title": "Nocturne",
+   "kind": "Série",
+   "year": "2026",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/643/1609138.jpg",
+   "source": "TVmaze",
+   "new": true
+  },
+  {
+   "title": "It's Florida, Man",
+   "kind": "Série",
+   "year": "2024",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/539/1348204.jpg",
+   "source": "TVmaze",
+   "new": true
+  },
+  {
    "title": "Stick",
    "kind": "Série",
    "year": "2025",
    "image": "https://static.tvmaze.com/uploads/images/original_untouched/568/1420046.jpg",
+   "source": "TVmaze",
+   "new": true
+  },
+  {
+   "title": "Tulsa King",
+   "kind": "Série",
+   "year": "2022",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/431/1078582.jpg",
+   "source": "TVmaze",
+   "new": true
+  },
+  {
+   "title": "Percy Jackson et les Olympiens",
+   "kind": "Série",
+   "year": "2023",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/651/1628737.jpg",
    "source": "TVmaze",
    "new": true
   },
@@ -50,274 +106,10 @@
    "new": true
   },
   {
-   "title": "Dexter: Resurrection",
-   "kind": "Série",
-   "year": "2025",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/648/1621800.jpg",
-   "source": "TVmaze",
-   "new": true
-  },
-  {
-   "title": "Bad Monkey",
-   "kind": "Série",
-   "year": "2024",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/533/1332705.jpg",
-   "source": "TVmaze",
-   "new": true
-  },
-  {
-   "title": "12 12 12",
-   "kind": "Série",
-   "year": "2026",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/638/1596426.jpg",
-   "source": "TVmaze",
-   "new": true
-  },
-  {
-   "title": "Nocturne",
-   "kind": "Série",
-   "year": "2026",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/643/1609138.jpg",
-   "source": "TVmaze",
-   "new": true
-  },
-  {
-   "title": "Yellowjackets",
-   "kind": "Série",
-   "year": "2021",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/449/1124410.jpg",
-   "source": "TVmaze",
-   "new": true
-  },
-  {
-   "title": "Tulsa King",
+   "title": "Reacher",
    "kind": "Série",
    "year": "2022",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/431/1078582.jpg",
-   "source": "TVmaze",
-   "new": true
-  },
-  {
-   "title": "It's Florida, Man",
-   "kind": "Série",
-   "year": "2024",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/539/1348204.jpg",
-   "source": "TVmaze",
-   "new": true
-  },
-  {
-   "title": "Better Call Saul",
-   "kind": "Série",
-   "year": "2015",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/219/547711.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "Succession",
-   "kind": "Série",
-   "year": "2018",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/219/547657.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "House of the Dragon",
-   "kind": "Série",
-   "year": "2022",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/218/547436.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "Cobra Kai",
-   "kind": "Série",
-   "year": "2018",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/291/728912.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "Fallout",
-   "kind": "Série",
-   "year": "2024",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/514/1285808.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "Brooklyn Nine-Nine",
-   "kind": "Série",
-   "year": "2013",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/13/34649.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "Dark",
-   "kind": "Série",
-   "year": "2017",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/219/547866.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "3 Body Problem",
-   "kind": "Série",
-   "year": "2024",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/509/1274437.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "Friends",
-   "kind": "Série",
-   "year": "1994",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/219/548045.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "The White Lotus",
-   "kind": "Série",
-   "year": "2021",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/334/835010.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "Black Mirror",
-   "kind": "Série",
-   "year": "2011",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/219/547644.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "The Penguin",
-   "kind": "Série",
-   "year": "2024",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/535/1339909.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "Squid Game",
-   "kind": "Série",
-   "year": "2021",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/352/881314.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "Euphoria",
-   "kind": "Série",
-   "year": "2019",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/388/972131.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "Loki",
-   "kind": "Série",
-   "year": "2021",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/388/970215.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "Kaamelott",
-   "kind": "Série",
-   "year": "2005",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/226/566497.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "Sex Education",
-   "kind": "Série",
-   "year": "2019",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/219/549183.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "Mr. Robot",
-   "kind": "Série",
-   "year": "2015",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/218/547149.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "Mercredi",
-   "kind": "Série",
-   "year": "2022",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/423/1059627.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "Only Murders in the Building",
-   "kind": "Série",
-   "year": "2021",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/331/829547.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "La Chronique des Bridgerton",
-   "kind": "Série",
-   "year": "2020",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/400/1000750.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "Le Bazar de la Charité",
-   "kind": "Série",
-   "year": "2019",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/249/624448.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "Marseille",
-   "kind": "Série",
-   "year": "2016",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/223/558654.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "Vikings",
-   "kind": "Série",
-   "year": "2013",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/93/233095.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "Silo",
-   "kind": "Série",
-   "year": "2023",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/460/1151687.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "The Mandalorian",
-   "kind": "Série",
-   "year": "2019",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/245/612595.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "Narcos",
-   "kind": "Série",
-   "year": "2015",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/71/179118.jpg",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/380/950091.jpg",
    "source": "TVmaze",
    "new": false
   },
@@ -330,106 +122,34 @@
    "new": false
   },
   {
-   "title": "Peaky Blinders",
-   "kind": "Série",
-   "year": "2013",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/219/547515.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "The Last of Us",
-   "kind": "Série",
-   "year": "2023",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/429/1072778.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "Les Anneaux de Pouvoir",
-   "kind": "Série",
-   "year": "2022",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/422/1057442.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "The Rookie",
-   "kind": "Série",
-   "year": "2018",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/423/1058256.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "La Flamme",
+   "title": "Outer Banks",
    "kind": "Série",
    "year": "2020",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/278/696201.jpg",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/344/862296.jpg",
    "source": "TVmaze",
    "new": false
   },
   {
-   "title": "Le Bureau des Légendes",
-   "kind": "Série",
-   "year": "2015",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/223/558377.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "Dune: Prophecy",
-   "kind": "Série",
-   "year": "2024",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/544/1361245.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "The Night Agent",
+   "title": "Lockwood & Co.",
    "kind": "Série",
    "year": "2023",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/453/1133473.jpg",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/443/1109973.jpg",
    "source": "TVmaze",
    "new": false
   },
   {
-   "title": "Ted Lasso",
+   "title": "Blue Eye Samurai",
    "kind": "Série",
-   "year": "2020",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/265/663171.jpg",
+   "year": "2023",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/491/1227759.jpg",
    "source": "TVmaze",
    "new": false
   },
   {
-   "title": "Shōgun",
-   "kind": "Série",
-   "year": "2024",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/506/1265761.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "La Casa de Papel",
+   "title": "Ozark",
    "kind": "Série",
    "year": "2017",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/219/547630.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "The Boys",
-   "kind": "Série",
-   "year": "2019",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/219/547584.jpg",
-   "source": "TVmaze",
-   "new": false
-  },
-  {
-   "title": "Lupin",
-   "kind": "Série",
-   "year": "2021",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/292/730986.jpg",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/219/547674.jpg",
    "source": "TVmaze",
    "new": false
   },
@@ -442,18 +162,18 @@
    "new": false
   },
   {
-   "title": "Dix pour cent",
+   "title": "La Chronique des Bridgerton",
    "kind": "Série",
-   "year": "2015",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/223/559274.jpg",
+   "year": "2020",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/400/1000750.jpg",
    "source": "TVmaze",
    "new": false
   },
   {
-   "title": "Stranger Things",
+   "title": "Avatar, le dernier maître de l'air",
    "kind": "Série",
-   "year": "2016",
-   "image": "https://static.tvmaze.com/uploads/images/original_untouched/410/1025702.jpg",
+   "year": "2024",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/505/1263240.jpg",
    "source": "TVmaze",
    "new": false
   },
@@ -466,6 +186,62 @@
    "new": false
   },
   {
+   "title": "Marseille",
+   "kind": "Série",
+   "year": "2016",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/223/558654.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "Narcos",
+   "kind": "Série",
+   "year": "2015",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/71/179118.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "Brooklyn Nine-Nine",
+   "kind": "Série",
+   "year": "2013",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/13/34649.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "Mercredi",
+   "kind": "Série",
+   "year": "2022",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/423/1059627.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "Slow Horses",
+   "kind": "Série",
+   "year": "2022",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/471/1178812.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "Better Call Saul",
+   "kind": "Série",
+   "year": "2015",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/219/547711.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "House of the Dragon",
+   "kind": "Série",
+   "year": "2022",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/218/547436.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
    "title": "Arcane",
    "kind": "Série",
    "year": "2021",
@@ -474,10 +250,234 @@
    "new": false
   },
   {
+   "title": "Westworld",
+   "kind": "Série",
+   "year": "2016",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/218/547463.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "Loki",
+   "kind": "Série",
+   "year": "2021",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/388/970215.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "Vikings",
+   "kind": "Série",
+   "year": "2013",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/93/233095.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "The Rookie",
+   "kind": "Série",
+   "year": "2018",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/423/1058256.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "The Bear",
+   "kind": "Série",
+   "year": "2022",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/413/1034281.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "Kaamelott",
+   "kind": "Série",
+   "year": "2005",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/226/566497.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "Dark",
+   "kind": "Série",
+   "year": "2017",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/219/547866.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "Mr. Robot",
+   "kind": "Série",
+   "year": "2015",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/218/547149.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "Ted Lasso",
+   "kind": "Série",
+   "year": "2020",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/265/663171.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "Only Murders in the Building",
+   "kind": "Série",
+   "year": "2021",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/331/829547.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "La Flamme",
+   "kind": "Série",
+   "year": "2020",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/278/696201.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "The White Lotus",
+   "kind": "Série",
+   "year": "2021",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/334/835010.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
    "title": "Daredevil: Born Again",
    "kind": "Série",
    "year": "2025",
    "image": "https://static.tvmaze.com/uploads/images/original_untouched/556/1390751.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "Emily in Paris",
+   "kind": "Série",
+   "year": "2020",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/276/690397.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "Les Anneaux de Pouvoir",
+   "kind": "Série",
+   "year": "2022",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/422/1057442.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "3 Body Problem",
+   "kind": "Série",
+   "year": "2024",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/509/1274437.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "The Penguin",
+   "kind": "Série",
+   "year": "2024",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/535/1339909.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "The Boys",
+   "kind": "Série",
+   "year": "2019",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/219/547584.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "Cobra Kai",
+   "kind": "Série",
+   "year": "2018",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/291/728912.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "True Detective",
+   "kind": "Série",
+   "year": "2014",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/165/414272.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "Game of Thrones",
+   "kind": "Série",
+   "year": "2011",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/213/533549.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "The Mandalorian",
+   "kind": "Série",
+   "year": "2019",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/245/612595.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "Fallout",
+   "kind": "Série",
+   "year": "2024",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/514/1285808.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "Le Bureau des Légendes",
+   "kind": "Série",
+   "year": "2015",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/223/558377.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "Breaking Bad",
+   "kind": "Série",
+   "year": "2008",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/219/547904.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "Sex Education",
+   "kind": "Série",
+   "year": "2019",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/219/549183.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "Fondation",
+   "kind": "Série",
+   "year": "2021",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/262/656680.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "Andor",
+   "kind": "Série",
+   "year": "2022",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/418/1046464.jpg",
+   "source": "TVmaze",
+   "new": false
+  },
+  {
+   "title": "The Crown",
+   "kind": "Série",
+   "year": "2016",
+   "image": "https://static.tvmaze.com/uploads/images/original_untouched/219/547503.jpg",
    "source": "TVmaze",
    "new": false
   }
