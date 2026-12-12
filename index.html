@@ -456,7 +456,8 @@
     menu.kind = 'vidaa';
     var on = takeoverKnown();
     showMenu('Accueil automatique : ' + (on ? 'activé' : 'désactivé'), on
-      ? [{ label: 'Passer à l’accueil VIDAA (désactive l’accueil auto)', act: 'vidaa-off' }, { label: 'Annuler', act: 'cancel' }]
+      ? [{ label: 'Aller à l’accueil VIDAA', act: 'vidaa-home' },
+         { label: 'Désactiver l’accueil automatique', act: 'vidaa-off' }, { label: 'Annuler', act: 'cancel' }]
       : [{ label: 'Réactiver l’accueil automatique', act: 'takeover-on' }, { label: 'Aller à l’accueil VIDAA', act: 'vidaa-home' },
          { label: 'Annuler', act: 'cancel' }]);
   }
