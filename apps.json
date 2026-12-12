@@ -1,0 +1,513 @@
+{
+ "apps": [
+  {
+   "appId": "284",
+   "name": "Chaînes TV",
+   "icon": "https://img.vidaahub.com/vidaa/2025/12/202512030945137285.jpg",
+   "native": true,
+   "bg": "rgb(15,18,25)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAFElEQVR4AWLiF5L8D8JMDFCAhwEAAAD//2f/k7wAAAAGSURBVAMAYW0CfWl1zHgAAAAASUVORK5CYII=",
+   "glow": [
+    149,
+    134,
+    21
+   ]
+  },
+  {
+   "appId": "1",
+   "name": "Netflix",
+   "icon": "https://img.vidaahub.com/vidaa/2023/11/202311090857551807.png",
+   "native": true,
+   "bg": "rgb(255,255,255)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAEUlEQVR4AWL6DwVMDFCAhwEAAAD//2z0pOgAAAAGSURBVAMARAYIA/dJAwQAAAAASUVORK5CYII=",
+   "glow": [
+    236,
+    88,
+    92
+   ]
+  },
+  {
+   "appId": "295",
+   "name": "Disney+",
+   "icon": "https://img.vidaahub.com/vidaa/2024/11/202411260732081526.png",
+   "url": "https://cd-dmgz.bamgrid.com/bbd/hisense_tv/index.html",
+   "bg": "rgb(1,65,79)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAMklEQVR4AWJiUDP+z6Bg+J+JgZuXgYGFmYGJQQDIYGcHMiQkGBj5eYAMCysGFiVZBgAAAAD//wg4IGUAAAAGSURBVAMAeW0D/pFyUNMAAAAASUVORK5CYII=",
+   "glow": [
+    4,
+    78,
+    93
+   ]
+  },
+  {
+   "appId": "2",
+   "name": "Prime Video",
+   "icon": "https://img.vidaahub.com/vidaa/2024/11/202411210932408667.png",
+   "native": true,
+   "bg": "rgb(9,122,255)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAFElEQVR4AWISqP3/H4SZGKAADwMAAAD///j3aNAAAAAGSURBVAMAy+cFIYqdIFcAAAAASUVORK5CYII=",
+   "glow": [
+    13,
+    124,
+    255
+   ]
+  },
+  {
+   "appId": "351",
+   "name": "Apple TV",
+   "icon": "https://img.vidaahub.com/vidaa/2025/11/202511050649298835.png",
+   "url": "https://atve.tv.apple.com/94819831-5404-4438-810e-afb648d6a826/tvw_1dc2aab0a313427dbc11818be8a18bd9/",
+   "bg": "rgb(34,34,34)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAKklEQVR4AWLS1dX9r6en95/p169fDD9//mRg+v37NwMIg0VAokwgYRADAAAA//9//Y3jAAAABklEQVQDACxxGoq09elqAAAAAElFTkSuQmCC",
+   "glow": [
+    151,
+    164,
+    172
+   ]
+  },
+  {
+   "appId": "313",
+   "name": "CANAL+",
+   "icon": "https://img.vidaahub.com/vidaa/2025/5/202505150209355378.png",
+   "url": "https://fork.prod.middle-bo.canal.canalplustech.pro/service/vidaa ",
+   "bg": "rgb(0,0,0)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAFklEQVR4AWJiYGD4D8IgBpBmYMDDAAAAAP//IvMdEQAAAAZJREFUAwBO7QIJJ3ndtQAAAABJRU5ErkJggg==",
+   "glow": [
+    150,
+    150,
+    160
+   ]
+  },
+  {
+   "appId": "334",
+   "name": "Paramount+",
+   "icon": "https://img.vidaahub.com/vidaa/2022/5/202205090739158843.png",
+   "url": "https://www.intl.paramountplus.com/smart-console-apps/vidaa/",
+   "bg": "rgb(0,103,255)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAFElEQVR4AWJiSP//H4SZGKAADwMAAAD//1F5d0EAAAAGSURBVAMAv5sE1ZDggewAAAAASUVORK5CYII=",
+   "glow": [
+    8,
+    107,
+    255
+   ]
+  },
+  {
+   "appId": "1947",
+   "name": "TF1+",
+   "icon": "https://img.vidaahub.com/vidaa/2024/1/202401080924346571.png",
+   "url": "https://smart-tv-vidaa.prod.p.tf1.fr/?source=atf",
+   "bg": "rgb(23,50,236)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAIUlEQVR4AWKSNP//H4SZGKAAwfj39wsDCDP9/LCPAYQBAAAA//+2+HeRAAAABklEQVQDACWyD9N/FoG9AAAAAElFTkSuQmCC",
+   "glow": [
+    25,
+    52,
+    239
+   ]
+  },
+  {
+   "appId": "2266",
+   "name": "france.tv",
+   "icon": "https://img.vidaahub.com/vidaa/2024/4/202404100649122474.png",
+   "url": "https://hisense-smart-tv.yatta.francetv.fr/",
+   "bg": "rgb(32,32,32)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAFElEQVR4AWJSUFD4D8JMDFCAhwEAAAD//wJQSBAAAAAGSURBVAMAba0CyX4AkhUAAAAASUVORK5CYII=",
+   "glow": [
+    147,
+    92,
+    61
+   ]
+  },
+  {
+   "appId": "2387",
+   "name": "Chaînes TNT",
+   "icon": "https://img.vidaahub.com/vidaa/2025/7/202507040243166842.jpg",
+   "native": true,
+   "bg": "rgb(15,18,25)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAFElEQVR4AWLiF5L8D8JMDFCAhwEAAAD//2f/k7wAAAAGSURBVAMAYW0CfWl1zHgAAAAASUVORK5CYII=",
+   "glow": [
+    48,
+    34,
+    81
+   ]
+  },
+  {
+   "appId": "2282",
+   "name": "SFR",
+   "icon": "https://img.vidaahub.com/vidaa/2024/4/202404250605142536.png",
+   "url": "https://static-cdn.tv.sfr.net/wztv/sfrtv/hisense/index.html",
+   "bg": "rgb(226,0,26)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAFElEQVR4AWJ6xCD1H4SZGKAADwMAAAD//x1GkhEAAAAGSURBVAMAoTUEAXJ+x+cAAAAASUVORK5CYII=",
+   "glow": [
+    226,
+    5,
+    30
+   ]
+  },
+  {
+   "appId": "2584",
+   "name": "Xbox Cloud",
+   "icon": "https://img.vidaahub.com/vidaa/2026/6/202606290146355685.jpg",
+   "url": "https://play.xbox.com/_external/init",
+   "bg": "rgb(0,0,0)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAFklEQVR4AWJiYGD4D8IgBpBmYMDDAAAAAP//IvMdEQAAAAZJREFUAwBO7QIJJ3ndtQAAAABJRU5ErkJggg==",
+   "glow": [
+    35,
+    63,
+    7
+   ]
+  },
+  {
+   "appId": "2181",
+   "name": "Kids",
+   "icon": "https://img.vidaahub.com/vidaa/2025/12/202512030227367459.jpg",
+   "native": true,
+   "bg": "rgb(62,110,255)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAFElEQVR4AWKyy/v/H4SZGKAADwMAAAD//16rfEUAAAAGSURBVAMA1jEFXxZXuqwAAAAASUVORK5CYII=",
+   "glow": [
+    74,
+    116,
+    241
+   ]
+  },
+  {
+   "appId": "196",
+   "name": "RMC SPORT",
+   "icon": "https://img.vidaahub.com/vidaa/2021/11/202111120608531527.png",
+   "url": "https://static-cdn.tv.sfr.net/wztv/rmcsport_v2/hisense/app/index.html",
+   "bg": "rgb(38,60,124)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAIklEQVR4AWJSt6n9CcJMDAz/GUAAyGAE0QxABpgGMSBSAAAAAP//La6W9QAAAAZJREFUAwC7HgW81QknbQAAAABJRU5ErkJggg==",
+   "glow": [
+    42,
+    63,
+    126
+   ]
+  },
+  {
+   "appId": "162",
+   "name": "DAZN",
+   "icon": "https://img.vidaahub.com/vidaa/2024/5/202405300640297559.png",
+   "url": "https://tv.dazn.com/app/vidaa/",
+   "bg": "rgb(8,14,18)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAFElEQVR4AWLi4BP6D8JMDFCAhwEAAAD//xYjVcEAAAAGSURBVAMAW6kCWVxGDvAAAAAASUVORK5CYII=",
+   "glow": [
+    10,
+    16,
+    20
+   ]
+  },
+  {
+   "appId": "2378",
+   "name": "HBO Max",
+   "icon": "https://img.vidaahub.com/vidaa/2025/7/202507091016437937.png",
+   "url": "https://vidaa.play.max.com/",
+   "bg": "rgb(4,8,18)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAOUlEQVR4AQAtANL/AgACC/8AAgv/AgUICAAFBwgAAgMDBAADBAQAAv38/AD+/fwAAvv5+AD6+PgAAAAA///fvLFiAAAABklEQVQDAMoaDiOCxx9WAAAAAElFTkSuQmCC",
+   "glow": [
+    17,
+    23,
+    33
+   ]
+  },
+  {
+   "appId": "3",
+   "name": "YouTube (appli)",
+   "icon": "https://img.vidaahub.com/vidaa/2023/11/202311090858299321.png",
+   "native": true,
+   "bg": "rgb(255,255,255)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAEUlEQVR4AWL6DwVMDFCAhwEAAAD//2z0pOgAAAAGSURBVAMARAYIA/dJAwQAAAAASUVORK5CYII=",
+   "glow": [
+    255,
+    43,
+    43
+   ]
+  },
+  {
+   "appId": "287",
+   "name": "Molotov.TV",
+   "icon": "https://img.vidaahub.com/vidaa/2023/11/202311090922406418.png",
+   "url": "https://vidaa.molotov.tv",
+   "bg": "rgb(255,193,6)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAFElEQVR4AWL6f5DtMwgzMUABHgYAAAD//wxUNGYAAAAGSURBVAMA3qMFffgUvzkAAAAASUVORK5CYII=",
+   "glow": [
+    246,
+    187,
+    7
+   ]
+  },
+  {
+   "appId": "2309",
+   "name": "M6+",
+   "icon": "https://img.vidaahub.com/vidaa/2026/10/202610080146157246.png",
+   "url": "https://hisense--m6plus.6cloud.fr/",
+   "bg": "rgb(18,18,18)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAI0lEQVR4AWJiYWH5D8JMrKysDCDMxMHBwQDCCAYbGxsDCAMAAAD//w2s+woAAAAGSURBVAMAXikCw5p3nxgAAAAASUVORK5CYII=",
+   "glow": [
+    207,
+    200,
+    25
+   ]
+  },
+  {
+   "appId": "65",
+   "name": "Rakuten TV",
+   "icon": "https://img.vidaahub.com/vidaa/2023/11/202311090900492844.png",
+   "url": "https://prod-hisense-ui40-app.rakuten.tv/",
+   "bg": "rgb(192,0,0)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAFElEQVR4AWI6wMDwH4SZGKAADwMAAAD//xwrYFcAAAAGSURBVAMAje0DibciLjwAAAAASUVORK5CYII=",
+   "glow": [
+    192,
+    3,
+    3
+   ]
+  },
+  {
+   "appId": "173",
+   "name": "Pluto TV",
+   "icon": "https://img.vidaahub.com/vidaa/2024/4/202404160631521045.jpg",
+   "url": "https://app-hisense.pluto.tv/",
+   "bg": "rgb(0,0,0)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAFklEQVR4AWJiYGD4D8IgBpBmYMDDAAAAAP//IvMdEQAAAAZJREFUAwBO7QIJJ3ndtQAAAABJRU5ErkJggg==",
+   "glow": [
+    223,
+    213,
+    8
+   ]
+  },
+  {
+   "appId": "2470",
+   "name": "Ads Privacy",
+   "icon": "https://img.vidaahub.com/vidaa/2025/8/202508261017046604.png",
+   "url": "https://ads-privacy.vidaahub.com/",
+   "bg": "rgb(16,18,26)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAFElEQVR4AWISEJL6D8JMDFCAhwEAAAD//7z8JeQAAAAGSURBVAMAYhECgZIgTJUAAAAASUVORK5CYII=",
+   "glow": [
+    122,
+    75,
+    207
+   ]
+  },
+  {
+   "appId": "2256",
+   "name": "Spotify",
+   "icon": "https://img.vidaahub.com/vidaa/2026/5/202605290216573337.jpg",
+   "url": "https://api-partner.spotify.com/tvapp?platform=vidaa",
+   "bg": "rgb(30,215,96)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAFElEQVR4AWKSu57wH4SZGKAADwMAAAD//4hDsjgAAAAGSURBVAMAu6MEs5ErZv4AAAAASUVORK5CYII=",
+   "glow": [
+    30,
+    211,
+    94
+   ]
+  },
+  {
+   "appId": "2554",
+   "name": "Orange TV",
+   "icon": "https://img.vidaahub.com/vidaa/2025/11/202511180741371477.png",
+   "url": "https://smarttv-rp.orange.fr/vidaa/",
+   "bg": "rgb(255,255,255)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAEUlEQVR4AWL6DwVMDFCAhwEAAAD//2z0pOgAAAAGSURBVAMARAYIA/dJAwQAAAAASUVORK5CYII=",
+   "glow": [
+    255,
+    128,
+    14
+   ]
+  },
+  {
+   "appId": "2527",
+   "name": "Free TV",
+   "icon": "https://img.vidaahub.com/vidaa/2025/10/202510210818477822.png",
+   "url": "https://smarttv.oqee.net",
+   "bg": "rgb(255,255,255)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAEUlEQVR4AWL6DwVMDFCAhwEAAAD//2z0pOgAAAAGSURBVAMARAYIA/dJAwQAAAAASUVORK5CYII=",
+   "glow": [
+    237,
+    108,
+    109
+   ]
+  },
+  {
+   "appId": "2220",
+   "name": "ARTE",
+   "icon": "https://img.vidaahub.com/vidaa/2023/12/202312181031423527.png?resize=w_300,h_300",
+   "url": "https://smarttv.arte.tv/static/smartTV-html5-subset/current/?utm_source=vidaa&utm_medium=portal&utm_campaign=thumbnail_app",
+   "bg": "rgb(250,72,28)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAFElEQVR4AWL65SHzH4SZGKAADwMAAAD//1+kI0sAAAAGSURBVAMAwMUExdgpIvgAAAAASUVORK5CYII=",
+   "glow": [
+    250,
+    74,
+    30
+   ]
+  },
+  {
+   "appId": "47",
+   "name": "DEEZER",
+   "icon": "https://img.vidaahub.com/vidaa/2025/1/202501100241497703.png",
+   "url": "https://tv2.deezer.com/hisense",
+   "bg": "rgb(0,0,0)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAFklEQVR4AWJiYGD4D8IgBpBmYMDDAAAAAP//IvMdEQAAAAZJREFUAwBO7QIJJ3ndtQAAAABJRU5ErkJggg==",
+   "glow": [
+    144,
+    50,
+    226
+   ]
+  },
+  {
+   "appId": "2243",
+   "name": "Art Gallery",
+   "icon": "https://img.vidaahub.com/vidaa/2025/12/202512030817413563.jpg",
+   "url": "https://tvmodules-vidaa.vidaahub.com/vidaa-art/V1.0/index-vidaa-art.html",
+   "bg": "rgb(27,160,203)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAFElEQVR4AWKSXnD6PwgzMUABHgYAAAD//7WKXBUAAAAGSURBVAMAynkFFeQYJn0AAAAASUVORK5CYII=",
+   "glow": [
+    33,
+    163,
+    204
+   ]
+  },
+  {
+   "appId": "15",
+   "name": "AccuWeather",
+   "icon": "https://img.vidaahub.com/vidaa/2023/11/202311091029582894.png",
+   "native": true,
+   "bg": "rgb(243,111,33)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAFElEQVR4AWL6nK/4H4SZGKAADwMAAAD//7F1Ta8AAAAGSURBVAMAzIcFD4NL3gEAAAAASUVORK5CYII=",
+   "glow": [
+    243,
+    114,
+    37
+   ]
+  },
+  {
+   "appId": "16",
+   "name": "Navigateur",
+   "icon": "https://img.vidaahub.com/vidaa/2026/9/202609080730095607.png",
+   "native": true,
+   "browser": true,
+   "bg": "rgb(37,41,51)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAMElEQVR4AWISEJb+r6ym95+Jg4OTgYmJmYGJj1+QAQSYBISEGRgYGRmYuLi4GUAAAAAA//+lwpAJAAAABklEQVQDAHg7A2K4RrrbAAAAAElFTkSuQmCC",
+   "glow": [
+    37,
+    41,
+    50
+   ]
+  },
+  {
+   "appId": "164",
+   "name": "APP STORE",
+   "icon": "https://img.vidaahub.com/vidaa/2025/12/202512020641015543.jpg",
+   "native": true,
+   "bg": "rgb(15,18,25)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAFElEQVR4AWLiF5L8D8JMDFCAhwEAAAD//2f/k7wAAAAGSURBVAMAYW0CfWl1zHgAAAAASUVORK5CYII=",
+   "glow": [
+    17,
+    20,
+    27
+   ]
+  },
+  {
+   "appId": "2368",
+   "name": "Smart Life",
+   "icon": "https://img.vidaahub.com/vidaa/2025/11/202511280545546831.jpg",
+   "native": true,
+   "bg": "rgb(78,108,238)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAFElEQVR4AWLyy3n3H4SZGKAADwMAAAD//9a1Rq0AAAAGSURBVAMA1X0FWZQBxNMAAAAASUVORK5CYII=",
+   "glow": [
+    82,
+    112,
+    238
+   ]
+  },
+  {
+   "appId": "184",
+   "name": "On Demand",
+   "icon": "https://img.vidaahub.com/vidaa/2026/2/202602060557241329.jpg?resize=w_300,h_300",
+   "native": true,
+   "bg": "rgb(233,117,44)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAFElEQVR4AWJ6WarzH4SZGKAADwMAAAD//3+cxTkAAAAGSURBVAMAzpsFHc/HPdYAAAAASUVORK5CYII=",
+   "glow": [
+    233,
+    118,
+    46
+   ]
+  },
+  {
+   "appId": "2493",
+   "name": "Twitch",
+   "icon": "https://img.vidaahub.com/vidaa/2025/6/202506240840201910.png",
+   "url": "https://ryxjogfhxnvjuptmzkhk.tv.twitch.tv",
+   "bg": "rgb(145,70,255)",
+   "backdrop": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAFCAYAAABvsz2cAAAAFElEQVR4AWKa6Pb/PwgzMUABHgYAAAD//0UwmFwAAAAGSURBVAMA5J0FtdzIJeQAAAAASUVORK5CYII=",
+   "glow": [
+    140,
+    68,
+    246
+   ]
+  }
+ ],
+ "dock": [
+  "295",
+  "3",
+  "2256",
+  "313"
+ ],
+ "helper_dock": [
+  "1",
+  "cyt-yt",
+  "2",
+  "295"
+ ],
+ "sources": [
+  {
+   "id": "TV",
+   "name": "TV Channels"
+  },
+  {
+   "id": "HDMI1",
+   "name": "HDMI1"
+  },
+  {
+   "id": "HDMI2",
+   "name": "HDMI2"
+  },
+  {
+   "id": "HDMI3",
+   "name": "HDMI3"
+  },
+  {
+   "id": "AVS",
+   "name": "AV"
+  },
+  {
+   "id": "MusicSharing",
+   "name": "Partage de musique"
+  }
+ ],
+ "browser": {
+  "search": "https://search.brave.com/search?q=%s",
+  "region": "fr-fr",
+  "links": [
+   {
+    "name": "Brave Search",
+    "url": "https://search.brave.com/"
+   },
+   {
+    "name": "Wikipédia",
+    "url": "https://fr.wikipedia.org/"
+   },
+   {
+    "name": "Le Monde",
+    "url": "https://www.lemonde.fr/"
+   },
+   {
+    "name": "franceinfo",
+    "url": "https://www.francetvinfo.fr/"
+   },
+   {
+    "name": "Météo-France",
+    "url": "https://meteofrance.com/"
+   }
+  ]
+ },
+ "greeting_name": "",
+ "clock_24h": true
+}
