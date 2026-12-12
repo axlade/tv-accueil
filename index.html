@@ -15,10 +15,12 @@
   body { font-family: Outfit, OutfitLocal, sans-serif; color: #fff; -webkit-font-smoothing: antialiased; }
   .ambient { display: none; }
 
-  /* Background: a film or series of the moment, darkened so the clock reads, drifting slowly. */
-  #bg { position: absolute; inset: -3%; background-size: cover; background-position: center; opacity: 0;
-        transition: opacity 1.2s ease; will-change: transform; }
-  #bg.on { opacity: 1; animation: drift 45s ease-in-out infinite alternate; }
+  /* Background: a series from the selected app, darkened so the clock reads, drifting slowly.
+     Two layers, so one picture fades into the next. */
+  .bgl { position: absolute; inset: -3%; background-size: cover; background-position: center; opacity: 0;
+         transition: opacity .9s ease; will-change: transform, opacity;
+         animation: drift 45s ease-in-out infinite alternate; animation-play-state: paused; }
+  .bgl.on { opacity: 1; animation-play-state: running; }
   @keyframes drift { from { transform: scale(1); } to { transform: scale(1.07) translate(-1%, -.5%); } }
   #shade { position: absolute; inset: 0; pointer-events: none; transition: opacity .5s ease;
            background: radial-gradient(ellipse 62% 55% at 50% 44%, rgba(8,8,10,.5), rgba(8,8,10,.25) 100%),
@@ -152,7 +154,8 @@
 </style>
 </head>
 <body>
-<div id="bg"></div>
+<div id="bg" class="bgl"></div>
+<div id="bg2" class="bgl"></div>
 <div id="shade"></div>
 <div id="shade2"></div>
 <div id="bgCredit"></div>
@@ -371,6 +374,7 @@
     $('hero').classList.toggle('hidden', !inDock);
     if (app) { glassTo(focus.index); ambient(app); }
     else $('glass').classList.remove('on');
+    bgFollow(app);
   }
 
   function nearestCol(i) {
@@ -878,34 +882,78 @@
     build(); render();
     backdrop();
   }
-  // ---------- background: a series (TVmaze) or film (TMDB) picture, a new one each time this screen opens ----------
-  // fonds.json is written every morning next to the hosted page by a GitHub Action (.github/fonds.py); the helper's
-  // copy of this page reads the hosted one (backgrounds_url). No list or no picture: the plain background stays.
-  var bgShown = false;
+  // ---------- background: a picture of a series from the selected app (TVmaze), or a film (TMDB) ----------
+  // fonds.json is written every morning next to the hosted page by a GitHub Action (.github/fonds.py); each picture
+  // names its app (netflix, disney, canal…). One picture per app is drawn when this screen opens, so it changes at
+  // every return; apps with no pictures of their own get one from the whole list. The helper's copy of this page reads
+  // the hosted list (backgrounds_url). No list or no picture: the plain background stays.
+  var bg = { started: false, buckets: null, pick: {}, ready: {}, want: '', shown: '', layer: 0, timer: 0 };
+  var BG_APPS = [[/netflix/i, 'netflix'], [/disney/i, 'disney'], [/prime|amazon/i, 'prime'], [/apple/i, 'apple'],
+                 [/canal/i, 'canal'], [/hbo|^max$/i, 'hbo'], [/paramount/i, 'paramount'], [/tf1/i, 'tf1'],
+                 [/france\.?tv|france ?[2-5]/i, 'francetv'], [/m6/i, 'm6'], [/arte/i, 'arte']];
+  function bgKey(app) {
+    var n = (app && app.name) || '';
+    for (var i = 0; i < BG_APPS.length; i++)
+      if (BG_APPS[i][0].test(n)) return bg.buckets[BG_APPS[i][1]] ? BG_APPS[i][1] : '*';
+    return '*';
+  }
+  function bgPick(key) {
+    if (bg.pick[key]) return bg.pick[key];
+    var items = bg.buckets[key], last = '';
+    try { last = localStorage.getItem('cyt-bg-' + key) || ''; } catch (e) {}
+    var i = Math.floor(Math.random() * items.length);
+    if (items[i].image === last && items.length > 1) i = (i + 1) % items.length;
+    try { localStorage.setItem('cyt-bg-' + key, items[i].image); } catch (e) {}
+    return (bg.pick[key] = items[i]);
+  }
+  function bgLoad(pick, done) {
+    if (bg.ready[pick.image]) { if (done) done(); return; }
+    var img = new Image();
+    img.onload = function () { bg.ready[pick.image] = true; if (done) done(); };
+    img.src = pick.image;
+  }
+  function bgShow(key) {
+    var pick = bgPick(key);
+    bg.want = pick.image;
+    if (bg.shown === pick.image) return;
+    bgLoad(pick, function () {
+      if (bg.want !== pick.image || bg.shown === pick.image) return;
+      bg.shown = pick.image;
+      var next = $(bg.layer ? 'bg' : 'bg2'), prev = $(bg.layer ? 'bg2' : 'bg');
+      bg.layer = 1 - bg.layer;
+      next.style.backgroundImage = 'url("' + pick.image + '")';
+      next.classList.add('on');
+      prev.classList.remove('on');
+      var c = $('bgCredit'), t = document.createElement('b');
+      c.textContent = '';
+      t.textContent = pick.title;
+      c.appendChild(t);
+      c.appendChild(document.createTextNode('  ·  ' + (pick.kind || '') + (pick.year ? ' ' + pick.year : '') + '  ·  Image ' + (pick.source === 'TVmaze' ? 'TVmaze' : 'TMDB')));
+      c.classList.add('on');
+    });
+  }
+  // Called on every focus move: the buttons at the top keep the picture; a short pause lets the remote run along the dock.
+  function bgFollow(app) {
+    if (!bg.buckets || !app) return;
+    clearTimeout(bg.timer);
+    var key = bgKey(app);
+    bg.timer = setTimeout(function () { bgShow(key); }, 220);
+  }
   function backdrop() {
     var url = state.static ? 'fonds.json' : (state.loaded && state.loaded.backgrounds_url);
-    if (bgShown || !url) return;
-    bgShown = true;
+    if (bg.started || !url) return;
+    bg.started = true;
     fetch(url, { cache: 'no-store' }).then(function (r) { if (!r.ok) throw r.status; return r.json(); }).then(function (d) {
       var items = ((d && d.items) || []).filter(function (x) { return x && /^https:\/\/(image\.tmdb\.org|static\.tvmaze\.com)\/[\w\/.-]+$/.test(x.image); });
       if (!items.length) return;
-      var last = ''; try { last = localStorage.getItem('cyt-bg') || ''; } catch (e) {}
-      var i = Math.floor(Math.random() * items.length);
-      if (items[i].image === last && items.length > 1) i = (i + 1) % items.length;
-      var pick = items[i];
-      try { localStorage.setItem('cyt-bg', pick.image); } catch (e) {}
-      var img = new Image();
-      img.onload = function () {
-        $('bg').style.backgroundImage = 'url("' + pick.image + '")';
-        $('bg').classList.add('on');
-        var c = $('bgCredit'), b = document.createElement('b');
-        c.textContent = '';
-        b.textContent = pick.title;
-        c.appendChild(b);
-        c.appendChild(document.createTextNode('  ·  ' + (pick.kind || '') + (pick.year ? ' ' + pick.year : '') + '  ·  Image ' + (pick.source === 'TVmaze' ? 'TVmaze' : 'TMDB')));
-        c.classList.add('on');
-      };
-      img.src = pick.image;
+      var b = { '*': items };
+      items.forEach(function (x) { if (x.app && /^[a-z0-9]+$/.test(x.app)) (b[x.app] = b[x.app] || []).push(x); });
+      bg.buckets = b;
+      bgShow(bgKey(focused()));
+      // Fetch the dock's pictures ahead, so moving along it changes the picture at once.
+      setTimeout(function () {
+        for (var i = 0; i < state.dockSize && i < state.apps.length; i++) bgLoad(bgPick(bgKey(state.apps[i])));
+      }, 1500);
     }).catch(function () {});
   }
   function startStatic() {
